@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff7df">
+<meta name="description" content="A little collection of good days, kind words and letters for Katie.">
+<title>A Little Pocket of Sunshine · For Katie</title>
+<style>
+:root{--paper:#fffaf0;--cream:#fff4d8;--ink:#523e2d;--muted:#796a55;--gold:#edbf58;--line:#e4d9be;--green:#526c5e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff9ea;color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.35'/%3E%3C/svg%3E")}
+button,a{touch-action:manipulation}button{cursor:pointer;font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #a97128;outline-offset:5px}
+button{border:none}a{color:inherit}svg{display:block}h1,h2,h3,p{margin:0}
+.wrap{width:min(1130px,calc(100% - 48px));margin:auto}
+.top{padding:20px 0;border-bottom:1px solid #dfd2b470;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font:700 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.17em}.brand svg{width:28px;height:28px;color:#b98732}
+.top-note{font-size:14px;font-style:italic;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding:65px 0 55px;min-height:480px}
+.eyebrow{font:700 12px/1.4 Arial,sans-serif;letter-spacing:.20em;text-transform:uppercase;color:#936b31}
+h1{font-size:clamp(52px,6.7vw,91px);font-weight:400;line-height:.99;letter-spacing:-.052em;margin:19px 0 24px}
+h1 em{color:#a86a27;font-weight:400}
+.hero p{font-size:19px;max-width:450px;color:#77634e;line-height:1.65}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;background:#edbd5b;border:1px solid #d9a94e;border-radius:100px;text-decoration:none;font:600 14px/1.4 Arial,sans-serif;color:#4e3822;transition:background .2s,transform .2s;min-height:45px}
+.pill:hover{background:#f5cb76;transform:translateY(-2px)}.pill svg{width:17px;height:17px}
+.hero .pill{margin-top:23px}
+.postcard{position:relative;transform:rotate(2deg);padding:12px 12px 0;background:#fffdf5;border:1px solid #e4d4ab;box-shadow:0 16px 45px #886b3522,0 2px 8px #886b3515}
+.postcard-art{width:100%;aspect-ratio:1.35;overflow:hidden;background:#f4cc92}
+.postcard-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 7px 13px;font:italic 15px Georgia,serif;color:#8b724e}
+.stamp{font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#957345}
+.tape{position:absolute;width:115px;height:29px;background:#ecd798ad;top:-10px;left:calc(50% - 57px);transform:rotate(-7deg);clip-path:polygon(0 5%,100% 0,98% 20%,100% 30%,98% 44%,100% 65%,98% 80%,100% 100%,0 95%,2% 80%,0 65%,2% 50%,0 30%,2% 20%);z-index:2}
+.sunbeam{animation:float 8s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-6px)}}
+.daily{position:relative;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#f9e9b9;border:1px solid #e5d2a1;border-radius:10px;padding:28px 34px;margin-bottom:63px;box-shadow:0 4px 18px #9c78350a}
+.daily .eyebrow{font-size:11px}.daily blockquote{font-size:clamp(22px,3vw,34px);line-height:1.25;margin:10px 0 4px;max-width:800px;font-weight:400;letter-spacing:-.025em}.daily small{color:#866e4d;font-size:14px}
+.daily button{white-space:nowrap;background:#fff9e8;color:#71552f;border-color:#e3ce96}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}
+h2{font-size:clamp(32px,4.2vw,47px);line-height:1.14;font-weight:400;letter-spacing:-.035em}.section-head p{max-width:430px;color:var(--muted);font-size:16px}
+.letters{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.letter-card{position:relative;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:222px;padding:24px 24px 21px;border:1px solid var(--line);border-radius:9px;background:var(--paper);box-shadow:0 3px 0 #d5c7a628;transition:transform .25s,box-shadow .25s,border-color .25s}
+.letter-card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 12px 25px #83693716;border-color:#c9a45a}
+.letter-card:active{transform:translateY(0)}
+.letter-card .symbol{margin-bottom:4px;color:#a37933;width:49px;height:46px;display:grid;place-items:center;background:var(--shade,#f9e8b6);border-radius:50%;position:relative}
+.symbol svg{width:28px;height:28px}
+.letter-card h3{font-weight:400;font-size:23px;line-height:1.22;letter-spacing:-.015em}
+.letter-card p{font-size:15px;color:#806e57;line-height:1.43}
+.letter-card .open{margin-top:auto;padding-top:10px;font:700 11px Arial,sans-serif;letter-spacing:.10em;text-transform:uppercase;color:#896224}
+.read-mark{position:absolute;right:17px;top:18px;color:#647763;font:600 12px Arial,sans-serif}
+.special{margin:56px 0 55px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5%;background:#e8eddf;border:1px solid #d3dec9;border-radius:11px;padding:37px 39px;overflow:hidden;position:relative}
+.special h2{margin:12px 0 12px;color:#405c4b}.special p{font-size:17px;color:#556955;max-width:460px}.special .eyebrow{color:#65795b}
+.special .pill{margin-top:20px;background:#f9e4b5;border-color:#dcca9c}.special .illustration{display:flex;justify-content:center;align-items:center}
+.gift-art{width:min(100%,290px);transform:rotate(-5deg);filter:drop-shadow(0 7px 12px #55654a25)}
+.bottom{padding:0 0 48px;text-align:center}.bottom p{color:#947c57;font-size:16px;font-style:italic}
+footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#927f61;font:12px/1.5 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+dialog{border:0;background:transparent;padding:16px;width:min(590px,calc(100% - 20px));max-height:92dvh;overflow:auto;color:var(--ink)}
+dialog::backdrop{background:#392b1e9b;backdrop-filter:blur(5px)}
+dialog[open]{animation:arrive .35s ease-out}
+@keyframes arrive{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.letter-paper{background:#fffaf0;border:1px solid #d8c7a0;box-shadow:0 16px 45px #241b1945;min-height:300px;padding:clamp(24px,5vw,42px);position:relative;overflow:hidden;border-radius:5px}
+.letter-paper:before{content:"";position:absolute;inset:13px;border:1px solid #e6d9b8;pointer-events:none}
+.close{position:absolute;right:16px;top:16px;z-index:1;width:36px;height:36px;background:#f4ead2;border:1px solid #e2d3b4;border-radius:50%;font:24px/1 Arial,sans-serif}
+.seal{width:58px;height:58px;margin:0 auto 17px;background:#eac36b;border:2px solid #c49842;box-shadow:inset 0 0 0 4px #f0d392,0 2px 4px #b58b4c44;border-radius:50%;display:grid;place-items:center;color:#956328;font-size:28px}
+.paper-label{text-align:center}.letter-paper h2{text-align:center;margin:13px 0 25px;font-size:36px}
+.letter-body{font-size:18px;line-height:1.76;margin:0 auto;max-width:465px}
+.letter-body p{margin-bottom:15px}
+.letter-sign{font-style:italic;font-size:20px;color:#a07232;margin-top:21px}
+.letter-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:25px 0 0}
+.letter-actions .pill{font-size:13px;padding:10px 17px;min-height:40px;background:#f7e3aa}
+.letter-actions .secondary{background:#fffaf0;border-color:#d9c9a7}
+.toast{position:fixed;z-index:10;bottom:18px;left:50%;transform:translate(-50%,140%);background:#47614e;color:#fff9e4;padding:10px 20px;border-radius:30px;font:14px Arial,sans-serif;opacity:0;transition:.25s;pointer-events:none}.toast.visible{opacity:1;transform:translate(-50%,0)}
+@media(max-width:780px){.hero{gap:4%;padding:40px 0 36px}.hero p{font-size:17px}.daily{padding:22px;gap:14px}.letters{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column;gap:8px}.special{padding:28px}.letter-card{min-height:218px}}
+@media(max-width:560px){.wrap{width:calc(100% - 34px)}.top{padding:16px 0}.top-note{font-size:12px}.brand{font-size:10px;gap:6px}.brand svg{width:23px;height:23px}.hero{grid-template-columns:1fr;gap:35px;padding:32px 0 43px;text-align:center}.hero p{margin:auto}.hero h1{font-size:57px;margin:14px 0 20px}.postcard{max-width:390px;margin:0 auto;transform:rotate(1.4deg)}.daily{grid-template-columns:1fr;margin-bottom:40px;padding:21px;gap:16px}.daily button{justify-self:start}.section-head{margin-bottom:17px}.letters{gap:10px}.letter-card{padding:16px 13px;min-height:220px;gap:8px}.letter-card h3{font-size:21px}.letter-card p{font-size:14px}.letter-card .open{font-size:10px}.read-mark{font-size:10px;right:8px;top:12px}.special{grid-template-columns:1fr;text-align:center;margin:35px 0;gap:23px;padding:27px 23px}.special p{margin:auto}.gift-art{max-width:210px}.bottom{padding-bottom:32px}.letter-paper h2{font-size:31px}.letter-body{font-size:17px}}
+@media(max-width:350px){.letters{grid-template-columns:1fr}.letter-card{min-height:180px}.hero h1{font-size:48px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="8" fill="#e9bb5d"/><path d="M18 2v6m0 20v6M2 18h6m20 0h6M7 7l4 4m14 14 4 4M7 29l4-4m14-14 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> A little pocket of sunshine</div>
+ <span class="top-note">For Katie, always a little kindness.</span>
+</header>
+<main>
+ <section class="hero">
+  <div>
+   <div class="eyebrow">A small gift for all kinds of days</div>
+   <h1>Hey Katie,<br>here’s a little<br><em>sunshine.</em></h1>
+   <p>Whenever the day feels a little too long, or you just need a reason to smile, there’s a small collection of kind words waiting for you here.</p>
+   <a href="#letters" class="pill">Find a letter for today <span aria-hidden="true">♡</span></a>
+  </div>
+  <div class="postcard" aria-label="An illustrated golden sunset over a quiet beach">
+    <div class="tape" aria-hidden="true"></div>
+    <svg class="postcard-art" viewBox="0 0 560 415" role="img" aria-label="Golden sunset, rolling waves and a peaceful beach">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0cd83"/><stop offset=".55" stop-color="#f8dcb0"/><stop offset="1" stop-color="#efae8d"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#b3b99a"/><stop offset="1" stop-color="#658d87"/></linearGradient>
+        <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2d0a0"/><stop offset="1" stop-color="#e2bb88"/></linearGradient>
+        <radialGradient id="sun"><stop stop-color="#fff7c9"/><stop offset="1" stop-color="#ffe9a0"/></radialGradient>
+        <filter id="papergrain"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/></filter>
+      </defs>
+      <rect width="560" height="415" fill="url(#sky)"/>
+      <g opacity=".50" fill="#fff3cf"><path d="M-20 70Q70 40 105 68Q151 42 186 73H-20Z"/><path d="M332 58q40-20 61 1q29-20 50 2q48-4 85 11H332Z"/><path d="M5 141q80-22 154 0l-24 5H5Z"/></g>
+      <g class="sunbeam"><circle cx="281" cy="191" r="85" fill="#fff4b93e"/><circle cx="281" cy="191" r="65" fill="url(#sun)"/></g>
+      <path d="M0 247L53 215 97 225 158 204 189 216 224 247Z" fill="#a2a68a"/><path d="M343 247l75-38 30 11 53-25 59 26V247Z" fill="#9aa58d"/>
+      <path d="M0 244Q172 245 280 244T560 245V415H0Z" fill="url(#sea)"/>
+      <g stroke="#ffe9b0" stroke-linecap="round" opacity=".7"><path d="M218 254h126m-102 11h80m-104 14h130m-173 17h211m-180 18h134m-150 16h172" stroke-width="3"/><path d="M248 261h58m-115 20h23m128 7h34m-189 25h24m123 14h21" stroke-width="1.5"/></g>
+      <g fill="none" stroke="#d8e1c5" opacity=".73"><path d="M4 272q52-6 108 1m297 0q66-7 143 0M-9 301q92-14 164 3m232 4q85-15 180 2M-10 336q123-21 223-5m127 20q96-18 229-13" stroke-width="2"/></g>
+      <path d="M0 330Q105 368 216 349Q422 318 560 368V415H0Z" fill="#e6e4c6"/><path d="M0 341Q122 375 220 358Q414 327 560 379V415H0Z" fill="url(#sand)"/><path d="M0 338Q120 372 216 354Q414 325 560 374" stroke="#fff2cc" stroke-width="6" fill="none"/>
+      <path d="M0 415V364q49 21 110 51m450 0v-18q-41 4-74 18" fill="#cba575" opacity=".6"/>
+      <g stroke="#795f47" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M124 113q9-7 17 1q9-9 18-3"/><path d="M185 82q6-5 11 1q6-6 12-2"/><path d="M418 133q8-8 16 0q8-8 16-3"/></g>
+      <g fill="#886f4c" opacity=".65"><path d="M60 394l18-5 9 6-17 4Z"/><path d="M482 395l10-2 6 5-12 2Z"/></g>
+      <rect width="560" height="415" opacity=".095" filter="url(#papergrain)" style="mix-blend-mode:multiply"/>
+    </svg>
+    <div class="postcard-footer"><span>Somewhere the world slows down.</span><span class="stamp">With care · K</span></div>
+  </div>
+ </section>
+ <section class="daily" aria-label="Daily encouragement">
+   <div><div class="eyebrow" id="quote-label">Your little reminder for today</div><blockquote id="quote" aria-live="polite">You don’t have to have everything figured out to be doing a good job.</blockquote><small id="quote-caption">A little kindness for wherever today takes you.</small></div>
+   <button id="new-quote" class="pill" type="button">Another reminder <span aria-hidden="true">☼</span></button>
+ </section>
+ <section id="letters" aria-labelledby="letters-title">
+   <div class="section-head"><div><div class="eyebrow" style="margin-bottom:8px">The little letter box</div><h2 id="letters-title">Open when you need it.</h2></div><p>Whatever kind of day it is, pick an envelope. There’s no right order, and no need to read them all at once.</p></div>
+   <div class="letters" id="letter-grid"></div>
+ </section>
+ <section class="special">
+   <div><div class="eyebrow">One more little thing</div><h2>A Christmas letter.</h2><p>A small wish for your Christmas, for the year ahead, and for all the days in between.</p><button class="pill" id="christmas" type="button">Open your Christmas letter <span aria-hidden="true">✧</span></button></div>
+   <div class="illustration" aria-hidden="true">
+    <svg class="gift-art" viewBox="0 0 300 245"><defs><linearGradient id="gift" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d291"/><stop offset="1" stop-color="#d2a85b"/></linearGradient></defs><g stroke="#a19769" stroke-width="1.5" fill="none"><path d="M44 51v16m-8-8h16M257 83v20m-10-10h20M238 31v12m-6-6h12M63 195v12m-6-6h12"/></g><rect x="59" y="102" width="182" height="119" rx="3" fill="url(#gift)" stroke="#b68f49" stroke-width="1.5"/><path d="M59 102h182v24H59" fill="#be924e" opacity=".28"/><rect x="50" y="84" width="200" height="35" rx="3" fill="#f6d99e" stroke="#b68f49" stroke-width="1.5"/><rect x="136" y="84" width="28" height="137" fill="#6c8a6f"/><path d="M150 85c-9-33-52-64-78-37-20 25 26 39 78 37zm0 0c9-33 52-64 78-37 20 25-26 39-78 37z" fill="#779879" stroke="#516e57" stroke-width="2"/><path d="M150 85c-22-6-53-24-68-27m68 27c22-6 53-24 68-27" fill="none" stroke="#45664e" stroke-width="1.5"/><path d="M142 84q-3 35-31 53l-3-17-15-1q31-17 42-43m23 8q3 35 31 53l3-17 15-1q-31-17-42-43" fill="#6b8a6b" stroke="#536e57"/><ellipse cx="150" cy="82" rx="14" ry="12" fill="#9bb195" stroke="#516e57"/><g fill="#fff4d0"><circle cx="79" cy="142" r="3"/><circle cx="111" cy="164" r="3"/><circle cx="85" cy="199" r="3"/><circle cx="204" cy="149" r="3"/><circle cx="191" cy="189" r="3"/><circle cx="224" cy="205" r="3"/></g><path d="M206 120l32 13-4 34-54-19 7-30Z" fill="#fff8df" stroke="#c0a67b"/><path d="M201 144q-2-9 6-5q6-7 10 0q3 6-10 12Z" fill="#ba9160"/><path d="M198 122q-34-28-48-34" fill="none" stroke="#9e784b" stroke-width="1.5"/></svg>
+   </div>
+ </section>
+ <div class="bottom"><p>Come back whenever you feel like it. I hope a few of these words find you at the right time. ♡</p></div>
+</main>
+<footer>Made with a little sunshine · From Kyle to Katie</footer>
+</div>
+<dialog id="letter-dialog" aria-labelledby="letter-title">
+<article class="letter-paper">
+ <button class="close" type="button" id="close-letter" aria-label="Close letter">×</button>
+ <div class="seal" aria-hidden="true">♡</div><div class="eyebrow paper-label" id="letter-label">A little letter for Katie</div>
+ <h2 id="letter-title"></h2><div id="letter-body" class="letter-body"></div><div class="letter-sign">With a little sunshine,<br>Kyle ♡</div>
+ <div class="letter-actions"><button type="button" class="pill secondary" id="back-letter">Back to the letters</button><button type="button" class="pill" id="another-letter">Surprise me</button></div>
+</article>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(() => {
+'use strict';
+const icons={
+sun:'<circle cx="14" cy="14" r="5" fill="currentColor" stroke="none"/><path d="M14 2v4m0 16v4M2 14h4m16 0h4M5.5 5.5l3 3m11 11 3 3M5.5 22.5l3-3m11-11 3-3"/>',
+moon:'<path d="M23 18A10 10 0 0 1 10 5a10 10 0 1 0 13 13Z" fill="currentColor" opacity=".72"/><path d="M19 4v6m-3-3h6"/>',
+cloud:'<path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 2 11Z"/><path d="M10 23h8"/>',
+heart:'<path d="M14 24C4 18 1 12 5 7 8 3 12 5 14 9c2-4 6-6 9-2 4 5 1 11-9 17Z" fill="currentColor" opacity=".72"/>',
+star:'<path d="m14 2 3.8 8 8.7 1.1-6.4 6.1 1.7 8.7-7.8-4.2-7.8 4.2 1.7-8.7-6.4-6.1 8.7-1.1Z" fill="currentColor" opacity=".8"/>',
+cup:'<path d="M5 11h15v8a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5Z"/><path d="M20 13h2a3 3 0 0 1 0 6h-2M10 3q-3 3 0 5m6-5q-3 3 0 5"/>',
+car:'<path d="M3 17v-5l3-1 3-6h10l3 6 3 1v7H3m4-1h-2m18 0h-2M7 11h15"/><circle cx="8" cy="21" r="2" fill="currentColor"/><circle cx="20" cy="21" r="2" fill="currentColor"/>',
+wave:'<path d="M2 12q4-5 8 0t8 0t8 0M2 19q4-5 8 0t8 0t8 0"/><path d="M9 6h10"/>',
+book:'<path d="M14 6C10 3 5 3 2 5v18c4-2 8-2 12 1 4-3 8-3 12-1V5c-3-2-8-2-12 1Zm0 0v18M5 9c2-1 4-1 6 0m-6 5c2-1 4-1 6 0m6-5c2-1 4-1 6 0m-6 5c2-1 4-1 6 0"/>',
+flower:'<path d="M14 16v10m0-4q-5-7-10-4 2 6 10 4m0-3q5-7 10-4-2 6-10 4"/><g fill="currentColor" opacity=".65"><ellipse cx="14" cy="5" rx="3.5" ry="4"/><ellipse cx="20" cy="9" rx="4" ry="3.5" transform="rotate(30 20 9)"/><ellipse cx="18" cy="15" rx="3.5" ry="4" transform="rotate(-30 18 15)"/><ellipse cx="10" cy="15" rx="3.5" ry="4" transform="rotate(30 10 15)"/><ellipse cx="8" cy="9" rx="4" ry="3.5" transform="rotate(-30 8 9)"/></g><circle cx="14" cy="10" r="3" fill="#fff9dc"/>',
+flag:'<path d="M5 26V3m0 1c6-4 13 4 19 0v14c-6 4-13-4-19 0"/><path fill="currentColor" stroke="none" d="M6 4h4v5H6m4 0 5 1v5l-5-1m5-9 5 1v5l-5-1m5 1h4v5h-4m-14 0h4v3H6m9-4 5 1v4l-5-2"/>',
+compass:'<circle cx="14" cy="14" r="11"/><path d="m18 8-2 8-8 4 3-9Z" fill="currentColor" opacity=".75"/><path d="M14 3v3m0 16v3M3 14h3m16 0h3"/>',
+gift:'<path d="M4 12h20v14H4zM2 7h24v5H2zm12 0v19M14 7C7 7 4 1 9 1q5 0 5 6Zm0 0c7 0 10-6 5-6q-5 0-5 6Z"/>'
+};
+const letters=[
+{id:'tired',title:'When you’re exhausted',desc:'For the days that ask a little too much of you.',icon:'moon',shade:'#eee4d4',paragraphs:['Hey Katie,','If today has taken more energy than you had to give, I hope you let yourself put things down for a while. You don’t need to make the rest of the day productive just because you’ve been busy.','Get something good to eat, drink some water, put on something comfortable, and enjoy one of your favourite things: a really good sleep. No guilt about taking a nap, no need to squeeze one more task into the day. You did what you could today. That matters.','Rest is not something you have to earn. I hope tomorrow feels a little lighter.']},
+{id:'monday',title:'When it’s Monday again',desc:'A little courage before another long workday.',icon:'cup',shade:'#f7e2b1',paragraphs:['Good morning, Katie.','I know Mondays aren’t exactly your favourite. So before the week starts asking things of you, I hope you take a moment just for yourself.','You don’t need to carry the entire week on your shoulders today. Just take it one task, one break, and one little moment at a time.','May your coffee be good, your shift be kind, and your trip home be safe. You’ve got this. And when the day is done, please give yourself a proper rest.']},
+{id:'doubt',title:'When you doubt yourself',desc:'A reminder of what your effort is worth.',icon:'star',shade:'#ffedb2',paragraphs:['Dear Katie,','There will be days when you look at how far you still have to go and forget how far you’ve already come. I hope this is a small reminder that progress doesn’t always look impressive from the outside.','Showing up when things feel difficult, trying again, choosing to learn, and being patient with yourself all count. You don’t need to prove your worth by doing everything perfectly.','Keep going at your own pace. You are allowed to grow into the person you want to be, one day at a time.']},
+{id:'overwhelmed',title:'When everything feels heavy',desc:'A quiet place to pause for a minute.',icon:'cloud',shade:'#e3e9df',paragraphs:['Hey Katie,','If everything seems to be happening at once, you’re allowed to step back for a moment. You don’t have to find every answer tonight.','Take one slow breath. Notice something around you that feels familiar and safe. Maybe put your phone down, make a cup of tea, or look out the window for a little while.','Whatever you do next, make it something manageable. You don’t need to fix the whole world in one day. Please be gentle with yourself.']},
+{id:'happy',title:'When you’re having a good day',desc:'A little celebration of the good moments.',icon:'sun',shade:'#ffe8a4',paragraphs:['Hi Katie!','If today has given you a reason to smile, I hope you enjoy it without worrying about how long the feeling will last. Take pictures, play your favourite songs, and laugh at the silly things.','The small happy moments are worth noticing, too — a nice meal, a funny conversation, a peaceful drive, or a beautiful sky on the way home.','You deserve days that feel this good. I hope there are many more of them waiting for you.']},
+{id:'future',title:'When your dreams feel far away',desc:'For all the places you hope to travel to.',icon:'compass',shade:'#efd9b5',paragraphs:['Hey Katie,','Life isn’t a race, even if some days feel like one. You can take a detour, slow down, or change direction without losing what makes you you.','I hope you get to travel to the places you’ve saved on your phone, discover little towns you never planned to visit, and watch the sun set somewhere completely new. Even the trips that feel far away are worth dreaming about.','Keep making room for the things you love. There is so much of the world you haven’t seen yet, and I hope you get to experience it on your own terms.']},
+{id:'quiet',title:'When you need a peaceful moment',desc:'Imagine a sunset by the beach.',icon:'wave',shade:'#dce9e3',paragraphs:['Katie,','Imagine sitting somewhere by the ocean just before sunset. The air is cool, the waves are slow, and the sky is turning gold. There’s nowhere you need to be for the next few minutes.','Let the day fade into the background. You don’t have to reply to anything right now, or be anyone other than yourself.','I hope you find little moments like this in real life, too. A place where you can simply exist and feel at ease.']},
+{id:'smile',title:'When you just need a smile',desc:'A few words with no special occasion.',icon:'heart',shade:'#f5d9ce',paragraphs:['Hey Katie,','No particular reason for this letter. I just thought it would be nice to leave a little reminder that someone hopes your day is going well.','I hope something unexpectedly funny happens today. I hope your favourite song comes on at the perfect moment, the food is really good, and the sunset is especially pretty.','And if none of those things happen, I hope this tiny corner of the internet brings at least one small smile.']},
+{id:'drive',title:'When you need a long drive',desc:'An open road, Japanese cars and your favourite playlist.',icon:'car',shade:'#dce7dd',paragraphs:['Hey Katie,','Imagine the keys to a beautiful Japanese car, a tank full of fuel, an open road and absolutely no rush to get anywhere. Just your favourite songs, the scenery changing outside, and a sunset waiting somewhere ahead.','I know how much you enjoy long drives and cars. I hope life gives you plenty of chances to do the things that genuinely make you happy, even if they’re just spontaneous little adventures.','And whenever life gets a little too loud, I hope there’s a peaceful road you can take, a safe place to stop, and a moment to breathe. Take care, and always drive safely.']},
+{id:'race',title:'When life feels like a race',desc:'A little F1-inspired pit stop for your heart.',icon:'flag',shade:'#f2e1b9',paragraphs:['Katie,','Even the fastest cars in Formula 1 need a pit stop. They can’t keep running at full speed forever, and neither do you have to.','When a week feels like an endless race, let yourself slow down, change your tyres, recharge, and think about what actually matters. One difficult lap doesn’t decide the whole race.','There’s no podium you need to reach to deserve a good life. Enjoy your own journey, celebrate the little wins, and take a breather whenever you need one.']},
+{id:'flowers',title:'When you need a little beauty',desc:'A tiny garden of yellow flowers, just for you.',icon:'flower',shade:'#fae8a4',paragraphs:['Dear Katie,','If I could send a little garden through a screen, I’d fill it with soft yellow blooms, colourful petals, and all the little flowers that make you stop and smile. A bit of sunshine you could keep, even on cloudy days.','Flowers don’t all bloom at once. Some take a little longer, some grow in unexpected places, and all of them can be beautiful in their own time. I hope you remember that about yourself, too.','May there always be flowers to brighten your room, lovely things to notice on your walks, and reasons to feel a little more hopeful.']},
+{id:'book',title:'When you need a quiet chapter',desc:'A good book, a soft blanket and a peaceful night.',icon:'book',shade:'#eadfce',paragraphs:['Hey Katie,','I hope tonight is one of those evenings when you can get comfortable, open a book, and disappear into a little world of your own. No work left to worry about, no alarms for a little while, just a few pages before falling asleep.','Not every chapter in life will be your favourite, and that’s okay. One difficult chapter is never the whole story. You have so many pages left to turn, and so many good things you haven’t discovered yet.','Read as much or as little as you feel like, then let yourself enjoy a proper sleep. Whatever tomorrow brings, you can meet it tomorrow.']},
+{id:'christmas',title:'Merry Christmas, Katie.',desc:'A wish for the year ahead.',icon:'gift',shade:'#e2eadb',paragraphs:['Merry Christmas, Katie!','I wanted to give you something a little different this year. Something simple that you could come back to whenever you need a kind word, even long after Christmas is over.','I hope the coming year brings you exciting trips, long drives with beautiful views, thrilling F1 race weekends, Japanese cars to admire, heaps of lovely flowers, books you can’t put down, and all the peaceful sleep you could possibly want. Above all, I hope it brings you good health, laughter, and moments with the people who make you feel at home.','Thank you for being yourself. There is no big expectation behind this gift. I just hope it makes you smile, even a little. Enjoy your Christmas, and take good care of yourself.']}
+];
+const quotes=['You don’t have to have everything figured out to be doing a good job.','A slow day is still a day worth living.','Small steps are still steps forward.','Rest does not erase your progress.','You can be proud of yourself for simply showing up.','The world can wait a moment while you catch your breath.','You are allowed to have a good day without earning it first.','Not every road needs to be travelled at full speed.','You deserve the same kindness you give to other people.','A difficult day is not a difficult life.','Let today be good enough, even if it wasn’t perfect.','Some things take time. That doesn’t mean they aren’t growing.','Your pace is your own. There’s no need to race anyone.','You can start again as many times as you need.','The little things count more than you think.','You don’t have to be strong every minute of the day.','There are still sunsets you haven’t seen and songs you haven’t heard.','You are so much more than what you accomplish today.','Some days, taking care of yourself is the biggest achievement.','You are allowed to say no, slow down, and protect your peace.','May the things you’re looking forward to be worth the wait.','Take the next step, not the entire staircase.','You can have an unfinished day and still have a peaceful evening.','Even a small moment of joy is worth keeping.','A little patience with yourself goes a long way.','You can be both a work in progress and someone worth celebrating.','The best parts of your story may still be ahead.','There is no shame in needing a break.','Let yourself enjoy what is here, while gently working toward what’s next.','Today, be a little softer with yourself.','You don’t need a reason to do something kind for yourself.'];
+quotes.push('The best journeys leave plenty of room for detours.','Even the fastest drivers need a pit stop.','Bloom in your own season; there is no deadline for becoming yourself.','A difficult chapter is only one part of a much bigger story.','May your next sunset be somewhere you have always wanted to go.','A good book, a little quiet and a long sleep can be a beautiful evening.');
+const $=id=>document.getElementById(id);
+const dialog=$('letter-dialog'),grid=$('letter-grid'),body=$('letter-body');
+let current=null,lastFocus=null,read=new Set();
+try{read=new Set(JSON.parse(localStorage.getItem('katie-sunshine-opened-v1')||'[]'))}catch{}
+function icon(name){return '<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[name]+'</svg>'}
+function render(){grid.innerHTML='';for(const l of letters.filter(x=>x.id!=='christmas')){const button=document.createElement('button');button.type='button';button.className='letter-card';button.dataset.id=l.id;button.style.setProperty('--shade',l.shade);button.innerHTML='<span class="symbol">'+icon(l.icon)+'</span><span class="read-mark">'+(read.has(l.id)?'♡ Read':'')+'</span><h3>'+l.title+'</h3><p>'+l.desc+'</p><span class="open">Open letter · ♡</span>';button.addEventListener('click',()=>openLetter(l.id));grid.append(button)}}
+function openLetter(id){const letter=letters.find(x=>x.id===id);if(!letter)return;if(!dialog.open)lastFocus=document.activeElement;current=id;$('letter-title').textContent=letter.title;body.replaceChildren(...letter.paragraphs.map(t=>{const p=document.createElement('p');p.textContent=t;return p}));$('letter-label').textContent=id==='christmas'?'A Christmas wish':'A little letter for Katie';read.add(id);try{localStorage.setItem('katie-sunshine-opened-v1',JSON.stringify([...read]))}catch{};if(!dialog.open)dialog.showModal();dialog.scrollTop=0;$('close-letter').focus({preventScroll:true});render()}
+function closeLetter(){dialog.close()}
+dialog.addEventListener('close',()=>{if(lastFocus?.isConnected){lastFocus.focus()}else if(current){const b=grid.querySelector('[data-id="'+current+'"]');(b||$('christmas')).focus()}});
+dialog.addEventListener('click',e=>{if(e.target===dialog)closeLetter()});
+$('close-letter').addEventListener('click',closeLetter);$('back-letter').addEventListener('click',closeLetter);
+$('another-letter').addEventListener('click',()=>{const choices=letters.filter(x=>x.id!==current&&x.id!=='christmas');openLetter(choices[Math.floor(Math.random()*choices.length)].id)});
+$('christmas').addEventListener('click',()=>openLetter('christmas'));
+let date=new Date(),dailyIndex=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000)%quotes.length,index=dailyIndex;
+$('quote').textContent=quotes[index];$('quote-caption').textContent=new Intl.DateTimeFormat(undefined,{weekday:'long',month:'long',day:'numeric'}).format(date)+' · A new reminder each day.';
+$('new-quote').addEventListener('click',()=>{index=(index+1)%quotes.length;$('quote').textContent=quotes[index];$('quote-label').textContent=index===dailyIndex?'Your little reminder for today':'Another little reminder'});
+render();
+})();
+</script>
+</body>
+</html>
